@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "title": "Windows 11 Pro",
+        "price": 15,
+        "category": "os",
+        "image": "img/windows.jpg",
+        "description": "Новейшая операционная система с улучшенным интерфейсом"
+    },
+    {
+        "id": 2,
+        "title": "Microsoft Office",
+        "price": 25,
+        "category": "office",
+        "image": "img/office.jpg", 
+        "description": "Полный пакет офисных приложений для работы"
+    },
+    {
+        "id": 3,
+        "title": "Adobe Photoshop",
+        "price": 30,
+        "category": "design",
+        "image": "img/photoshop.jpg",
+        "description": "Профессиональный редактор для дизайнеров"
+    },
+    {
+        "id": 4,
+        "title": "Visual Studio Code", 
+        "price": 0,
+        "category": "development",
+        "image": "img/vscode.jpg",
+        "description": "Бесплатный редактор кода с огромными возможностями"
+    },
+    {
+        "id": 5,
+        "title": "Antivirus Pro",
+        "price": 12,
+        "category": "security",
+        "image": "img/antivirus.jpg",
+        "description": "Защита от вирусов и вредоносных программ"
+    },
+    {
+        "id": 6,
+        "title": "Video Editor",
+        "price": 18,
+        "category": "media",
+        "image": "img/editor.jpg",
+        "description": "Простой видеоредактор для начинающих"
+    }
+]
